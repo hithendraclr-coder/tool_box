@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ToolBox - free, simple everyday online tools for students and everyone.">
+  <title>ToolBox — Free Everyday Tools</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">T</span><span>Tool<span class="brand-accent">Box</span></span></a>
+    <nav><a href="#tools">Explore tools</a><a href="#about">About</a></nav>
+    <div class="top-actions">
+      <a class="account-link" href="signin.html">Sign in</a>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark or light mode">☾ <span>Theme</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> YOUR EVERYDAY DIGITAL TOOLKIT</div>
+      <h1>Small tools.<br><span>Big productivity.</span></h1>
+      <p class="hero-copy">Useful tools for study, work and everyday life — all in one simple place. Free to use, no account required.</p>
+      <div class="search-wrap">
+        <span class="search-icon">⌕</span>
+        <input id="searchInput" type="search" placeholder="Search tools — try “calculator” or “text”" autocomplete="off">
+        <kbd>⌘ K</kbd>
+      </div>
+      <div class="hero-meta"><span>✦ 17 practical tools</span><span>·</span><span>Fast & simple</span><span>·</span><span>Free forever</span></div>
+    </section>
+
+    <section class="tools-section" id="tools">
+      <div class="section-heading">
+        <div><div class="eyebrow muted">THE TOOL COLLECTION</div><h2>What do you need today?</h2></div>
+        <span class="tool-count" id="toolCount">12 TOOLS</span>
+      </div>
+      <div class="category-row" id="categories">
+        <button class="category active" data-category="All">All tools</button>
+        <button class="category" data-category="Calculators">Calculators</button>
+        <button class="category" data-category="Text">Text tools</button>
+        <button class="category" data-category="Converters">Converters</button>
+        <button class="category" data-category="Generators">Generators</button>
+        <button class="category" data-category="Images">Image tools</button>
+        <button class="category" data-category="Productivity">Productivity</button>
+      </div>
+      <div class="tool-grid" id="toolGrid">
+        <button class="tool-card" data-tool="age" data-category="Calculators" data-name="Age Calculator" data-desc="Calculate your exact age in years, months and days." data-icon="🎂" data-color="violet"><span class="card-icon">🎂</span><span class="card-body"><b>Age Calculator</b><small>Find your exact age in years, months and days.</small></span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="percentage" data-category="Calculators" data-name="Percentage Calculator" data-desc="Calculate percentages, marks and percentage change." data-icon="％" data-color="blue"><span class="card-icon">％</span><span class="card-body"><b>Percentage Calculator</b><small>Calculate marks, discounts and percentage change.</small></span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="bmi" data-category="Calculators" data-name="BMI Calculator" data-desc="Calculate body mass index from height and weight." data-icon="⚖️" data-color="green"><span class="card-icon">⚖️</span><span class="card-body"><b>BMI Calculator</b><small>Calculate your body mass index.</small></span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="gst" data-category="Calculators" data-name="GST Calculator" data-desc="Add or remove GST from an amount." data-icon="₹" data-color="orange"><span class="card-icon">₹</span><span class="card-body"><b>GST Calculator</b><small>Quickly calculate GST and final price.</small></span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="word" data-category="Text" data-name="Word Counter" data-desc="Count words, characters, sentences and reading time." data-icon="Aa" data-color="blue"><span class="card-icon">Aa</span><span class="card-body"><b>Word Counter</b><small>Count words, characters and reading time.</small></span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="case" data-category="Text" data-name="Text Case Converter" data-desc="Convert text to uppercase, lowercase and title case." data-icon="Tt" data-color="violet"><span class="card-icon">Tt</span><span class="card-body"><b>Text Case Converter</b><small>UPPERCASE, lowercase, Title Case and more.</small></span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="length" data-category="Converters" data-name="Length Converter" data-desc="Convert millimeters, centimeters, meters, kilometers, inches and feet." data-icon="↔" data-color="green"><span class="card-icon">↔</span><span class="card-body"><b>Length Converter</b><small>Convert metric and imperial measurements.</small></span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="temperature" data-category="Converters" data-name="Temperature Converter" data-desc="Convert Celsius, Fahrenheit and Kelvin." data-icon="🌡️" data-color="orange"><span class="card-icon">🌡️</span><span class="card-body"><b>Temperature Converter</b><small>Celsius, Fahrenheit and Kelvin conversion.</small></span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="password" data-category="Generators" data-name="Password Generator" data-desc="Generate strong random passwords in your browser." data-icon="🔐" data-color="violet"><span class="card-icon">🔐</span><span class="card-body"><b>Password Generator</b><small>Create a strong random password locally.</small></span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="qr" data-category="Generators" data-name="QR Code Generator" data-desc="Create downloadable QR codes from text or URLs." data-icon="▦" data-color="blue"><span class="card-icon">▦</span><span class="card-body"><b>QR Code Generator</b><small>Make a QR code for text or a website URL.</small></span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="image" data-category="Images" data-name="Image Compressor" data-desc="Resize and compress JPG, PNG and WebP images in your browser." data-icon="▧" data-color="green"><span class="card-icon">▧</span><span class="card-body"><b>Image Compressor</b><small>Reduce image file size in your browser.</small></span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="tip" data-category="Calculators" data-name="Tip Calculator" data-desc="Split a bill and calculate tip per person." data-icon="🍽️" data-color="orange"><span class="card-icon">🍽️</span><span class="card-body"><b>Tip Calculator</b><small>Split bills and calculate tips easily.</small></span><span class="card-arrow">↗</span></button>
+
+        <button class="tool-card" data-tool="barcode" data-category="Generators" data-name="Barcode Generator" data-desc="Create downloadable Code 128 barcodes for labels and products." data-icon="▥" data-color="blue"><span class="card-icon">▥</span><span class="card-body"><b>Barcode Generator</b><small>Create Code 128 barcodes and download PNG.</small></span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="discount" data-category="Calculators" data-name="Discount Calculator" data-desc="Calculate sale price and savings after a discount." data-icon="％" data-color="orange"><span class="card-icon">％</span><span class="card-body"><b>Discount Calculator</b><small>Find final price and how much you save.</small></span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="dateDiff" data-category="Calculators" data-name="Date Difference" data-desc="Find the number of days between two dates." data-icon="📅" data-color="green"><span class="card-icon">📅</span><span class="card-body"><b>Date Difference</b><small>Count days, weeks and months between dates.</small></span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="random" data-category="Generators" data-name="Random Number Generator" data-desc="Generate a random number within a range." data-icon="🎲" data-color="violet"><span class="card-icon">🎲</span><span class="card-body"><b>Random Number</b><small>Pick random numbers for study or games.</small></span><span class="card-arrow">↗</span></button>
+        <button class="tool-card" data-tool="notes" data-category="Productivity" data-name="Quick Notes" data-desc="Write and save notes in this browser on this device." data-icon="📝" data-color="blue"><span class="card-icon">📝</span><span class="card-body"><b>Quick Notes</b><small>Save small reminders locally in your browser.</small></span><span class="card-arrow">↗</span></button>
+      </div>
+      <div class="empty-state" id="emptyState" hidden>No tools found. Try another search.</div>
+    </section>
+
+    <section class="bottom-banner" id="about">
+      <div><div class="eyebrow muted">MADE TO BE USEFUL</div><h2>Less searching.<br><span>More doing.</span></h2><p>ToolBox brings everyday utilities together in one clean workspace. Most tools run in your browser. QR codes and barcodes are generated directly in your browser.</p></div>
+      <div class="banner-art"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit-center">✦</div><span class="float-icon f1">％</span><span class="float-icon f2">Aa</span><span class="float-icon f3">▦</span></div>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">T</span><span>Tool<span class="brand-accent">Box</span></span></a><span>Useful tools for everyday life.</span><span>Built with care · © <span id="year"></span> ToolBox</span></footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head"><div class="modal-title-wrap"><span class="modal-icon" id="modalIcon">✦</span><div><div class="eyebrow muted" id="modalCategory">TOOL</div><h2 id="modalTitle">Tool title</h2></div></div><button class="close-modal" id="closeModal" aria-label="Close">×</button></div>
+      <p class="modal-description" id="modalDescription"></p>
+      <div class="tool-content" id="toolContent"></div>
+      <div class="modal-foot"><span>ToolBox · Free utility</span><button class="text-button" id="resetTool">Reset tool ↺</button></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.6/dist/JsBarcode.all.min.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
